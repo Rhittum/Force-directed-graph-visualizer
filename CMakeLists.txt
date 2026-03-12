@@ -1,0 +1,1 @@
+project(Obsidian-Graph)
